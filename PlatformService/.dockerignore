@@ -1,0 +1,32 @@
+
+# Build output
+**/bin/
+**/obj/
+out/
+
+# Git
+.git/
+.gitignore
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Local configuration overrides
+appsettings.Development.json
+
+# OS files
+.DS_Store
+Thumbs.db

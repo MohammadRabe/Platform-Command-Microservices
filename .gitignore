@@ -1,0 +1,87 @@
+
+# ==============================
+# .NET Build Artifacts
+# ==============================
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Ll]ogs/
+[Tt]est[Rr]esults/
+*.user
+*.suo
+*.cache
+*.pdb
+*.dll
+*.exe
+*.pdf
+# ==============================
+# Visual Studio
+# ==============================
+.vs/
+*.userosscache
+*.sln.docstates
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ==============================
+# NuGet
+# ==============================
+*.nupkg
+*.snupkg
+.nuget/
+
+# ==============================
+# Docker
+# ==============================
+**/.docker/
+docker-compose.override.yml
+
+# ==============================
+# Kubernetes
+# ==============================
+# Ignore local/generated Kubernetes files only.
+# Keep deployment YAML files tracked!
+**/kubeconfig
+**/kubeconfig.*
+**/secrets*.yaml
+**/secret*.yml
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Development.json
+appsettings.*.Local.json
+
+# Certificates and Keys
+*.pfx
+*.p12
+*.key
+*.pem
+*.crt
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.orig
